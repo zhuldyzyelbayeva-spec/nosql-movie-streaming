@@ -1,0 +1,20 @@
+{
+  "_id": {
+    "$oid": "675f1a09bc42d7e300000004"
+  },
+  "userId": {
+    "$oid": "675f1a09bc42d7e300000002"
+  },
+  "titleId": {
+    "$oid": "675f1a09bc42d7e300000001"
+  },
+  "score": {
+    "$numberInt": "5"
+  },
+  "createdAt": {
+    "$date": "2026-12-26T13:00:00Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T13:00:00Z"
+  }
+}

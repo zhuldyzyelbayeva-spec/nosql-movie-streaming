@@ -1,0 +1,20 @@
+{
+  "_id": {
+    "$oid": "675f1a09bc42d7e300000002"
+  },
+  "displayName": "Amina Sadykova",
+  "email": "amina.sadykova@example.com",
+  "registeredAt": {
+    "$date": "2026-10-01T08:20:00Z"
+  },
+  "subscription": {
+    "plan": "standard",
+    "status": "active",
+    "startsAt": {
+      "$date": "2026-12-15T00:00:00Z"
+    },
+    "expiresAt": {
+      "$date": "2027-01-15T00:00:00Z"
+    }
+  }
+}

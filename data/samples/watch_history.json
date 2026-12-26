@@ -1,0 +1,27 @@
+{
+  "_id": {
+    "$oid": "675f1a09bc42d7e300000003"
+  },
+  "userId": {
+    "$oid": "675f1a09bc42d7e300000002"
+  },
+  "titleId": {
+    "$oid": "675f1a09bc42d7e300000001"
+  },
+  "title": {
+    "name": "The Last Horizon",
+    "durationSec": {
+      "$numberInt": "6840"
+    }
+  },
+  "positionSec": {
+    "$numberInt": "1440"
+  },
+  "startedAt": {
+    "$date": "2026-12-26T11:00:00Z"
+  },
+  "updatedAt": {
+    "$date": "2026-12-26T11:24:00Z"
+  },
+  "completed": false
+}

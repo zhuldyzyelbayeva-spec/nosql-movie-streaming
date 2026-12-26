@@ -1,0 +1,15 @@
+graph ERD {
+ graph [bgcolor="white",pad=0.18,splines=line,fontname="DejaVu Sans"];
+ node [shape=box,style="rounded,filled",fillcolor="#F0F5F9",color="#57768B",fontname="DejaVu Sans",fontsize=11,margin="0.13,0.1"];
+ edge [color="#405A6C",fontname="DejaVu Sans",fontsize=10];
+ users [pos="235,340!",label="USER\nuserId, displayName\nemail, registeredAt"];
+ titles [pos="235,30!",label="TITLE\ntitleId, name, genre\nreleaseYear, durationSec, status"];
+ sub [pos="485,340!",label="SUBSCRIPTION\nplan, status\nstartsAt, expiresAt"];
+ hist [pos="30,185!",label="WATCH SESSION\nsessionId, positionSec\nstartedAt, updatedAt, completed"];
+ rate [pos="440,185!",label="RATING\nratingId, score\ncreatedAt, updatedAt"];
+ users -- sub [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" BGCOLOR="white"><TR><TD>current</TD></TR><TR><TD>1 : 0..1</TD></TR></TABLE>>];
+ users -- hist [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" BGCOLOR="white"><TR><TD>watches</TD></TR><TR><TD>1 : 0..N (~28)</TD></TR></TABLE>>];
+ titles -- hist [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" BGCOLOR="white"><TR><TD>viewed in</TD></TR><TR><TD>1 : 0..N (~519)</TD></TR></TABLE>>];
+ users -- rate [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" BGCOLOR="white"><TR><TD>writes</TD></TR><TR><TD>1 : 0..N (~2-3)</TD></TR></TABLE>>];
+ titles -- rate [label=<<TABLE BORDER="0" CELLBORDER="0" CELLSPACING="0" BGCOLOR="white"><TR><TD>receives</TD></TR><TR><TD>1 : 0..N (~47)</TD></TR></TABLE>>];
+}

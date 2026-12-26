@@ -1,0 +1,22 @@
+{
+  "_id": {
+    "$oid": "675f1a09bc42d7e300000001"
+  },
+  "name": "The Last Horizon",
+  "genre": "science fiction",
+  "releaseYear": {
+    "$numberInt": "2025"
+  },
+  "durationSec": {
+    "$numberInt": "6840"
+  },
+  "status": "available",
+  "ratingStats": {
+    "count": {
+      "$numberInt": "125"
+    },
+    "sum": {
+      "$numberInt": "548"
+    }
+  }
+}

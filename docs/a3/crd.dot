@@ -1,0 +1,15 @@
+digraph CRD {
+ graph [rankdir=TB,bgcolor="white",pad=0.18,nodesep=0.7,ranksep=0.85,splines=polyline,fontname="DejaVu Sans"];
+ node [shape=box,style="rounded,filled",fillcolor="#F0F5F9",color="#57768B",fontname="DejaVu Sans",fontsize=11,margin="0.15,0.1"];
+ edge [color="#405A6C",fontname="DejaVu Sans",fontsize=10,arrowhead=vee];
+ users [label="users\n_id, displayName, email, registeredAt\n\nEMBEDDED subscription (0..1)\nplan, status, startsAt, expiresAt"];
+ titles [label="titles\n_id, name, genre, releaseYear\ndurationSec, status\n\nEMBEDDED ratingStats\ncount, sum"];
+ hist [label="watch_history\n_id, userId (ref), titleId (ref)\npositionSec, startedAt, updatedAt, completed\n\nEMBEDDED title snapshot\nname, durationSec"];
+ rate [label="ratings\n_id, userId (ref), titleId (ref)\nscore, createdAt, updatedAt"];
+ {rank=same; hist; rate}
+ {rank=same; users; titles}
+ hist -> users [label="userId\nN : 1"];
+ hist -> titles [label="titleId\nN : 1"];
+ rate -> users [label="userId\nN : 1"];
+ rate -> titles [label="titleId\nN : 1"];
+}
