@@ -20,8 +20,6 @@ A user can have only one unfinished session per movie. To resume, find the exist
 
 ## Testing
 
-## Testing
-
 We connected to MongoDB Atlas and ran the following
 command in mongosh:
 load("queries/verify.js")
