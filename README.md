@@ -2,7 +2,7 @@
 
 NoSQL Assignment 3, Topic 6
 
-Team: Zhuldyz Yelbayeva and Gulariya Orazaliyeva (SE-2522)
+Team: Zhuldyz Yelbayeva and Guldariya Orazaliyeva 
 
 The project models a movie catalog, user accounts and subscriptions, watch history and ratings. All examples and workload numbers are synthetic.
 
@@ -20,4 +20,9 @@ A user can have only one unfinished session per movie. To resume, find the exist
 
 ## Testing
 
-Import the sample files into matching collections in a test database with Compass or mongoimport. In mongosh, select that database and run the queries. For a separate repeatable test, run `load("queries/verify.js")` from the repository directory. It creates a new test database, copies the sample data and checks progress, completion and duplicate-session handling. No existing database is overwritten. The scripts passed JavaScript syntax checks. Claude reported testing indexes.js, top3.js and verify.js on MongoDB 9.0.9 with all 12 checks passing; O3 used the userId_1_completed_1_updatedAt_-1 index. The team has not yet repeated the test independently. O7 transactions are not covered by verify.js.
+## Testing
+
+We connected to MongoDB Atlas and ran the following
+command in mongosh:
+load("queries/verify.js")
+All 12 tests passed. We checked watch progress, duplicate sessions and movie completion. The O7 transaction was not tested.
